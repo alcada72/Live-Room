@@ -1,0 +1,48 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id       String @id @default(cuid())
+  name     String
+  email    String @unique
+  telefone String @unique
+
+  avatar   String  @default("/default.png")
+  isOnline Boolean @default(false)
+
+  notificationToken String?
+  password          String
+
+  config config?
+
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  deleteAt  DateTime? @default(now())
+
+  @@map("usuarios")
+}
+
+enum Lang {
+  en
+  pt
+  fr
+}
+
+model config {
+  id   String @id @default(cuid())
+  lang Lang   @default(pt)
+
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade, onUpdate: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("configuracoes")
+}

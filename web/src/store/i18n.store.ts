@@ -9,16 +9,16 @@ interface LanguageState {
 }
 
 const secureStorage = {
-  getItem: async (name: string): Promise<string | null> => {
-    return await localStorage.getItemAsync(name);
+  getItem: (name: string) => {
+    return localStorage.getItem(name);
   },
 
-  setItem: async (name: string, value: string): Promise<void> => {
-    await localStorage.setItemAsync(name, value);
+  setItem: (name: string, value: string) => {
+    localStorage.setItem(name, value);
   },
 
-  removeItem: async (name: string): Promise<void> => {
-    await localStorage.removeItemAsync(name);
+  removeItem: (name: string) => {
+    localStorage.removeItem(name);
   },
 };
 
@@ -27,7 +27,7 @@ const languages: Langs[] = ["pt", "en", "fr"];
 export const useLanguageStore = create<LanguageState>()(
   persist(
     (set) => ({
-      lang: "pt",
+      lang: "en",
 
       setLanguage: (lang) => {
         set({ lang });

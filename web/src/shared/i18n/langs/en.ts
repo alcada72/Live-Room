@@ -89,8 +89,7 @@ const en = {
 
   // Backup
   backupSalesTitle: "Sales data backup",
-  backupSalesDescription:
-    "Back up your sales to prevent data loss.",
+  backupSalesDescription: "Back up your sales to prevent data loss.",
 
   backupNow: "Back up now",
   lastBackup: "Last backup: ",
@@ -112,7 +111,8 @@ const en = {
   backupData: "Backup data",
   backupFound: "Backup found",
   restoringBackup: "Restoring backup...",
-  ignoreBackupConfirmation: "Are you sure you want to ignore the backup? This action cannot be undone.",
+  ignoreBackupConfirmation:
+    "Are you sure you want to ignore the backup? This action cannot be undone.",
   includeVideos: "Include videos",
   includeVideosDescription: "Videos may increase the size of your backup",
 
@@ -155,6 +155,10 @@ const en = {
   signUp: "Sign up",
   signInWithGoogle: "signIn With Google",
   continueWithGoogle: "continue With Google",
+  loginDescription: "Please sign in to continue",
+  registerDescription: "Create an account to get started",
+  forgotPasswordDescription: "Enter your email to reset your password",
+  resetPassword: "Reset Password",
   enterPin: "Enter your Kamba pin",
   pinIncorrect: "Pin Incorrect.",
 

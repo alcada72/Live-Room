@@ -160,6 +160,11 @@ const fr: i18nType = {
   signUp: "Créer un compte",
   signInWithGoogle: "Se connecter avec Google",
   continueWithGoogle: "Continuer avec Google",
+  forgotPasswordDescription:
+    "Entrez votre adresse e-mail et nous vous enverrons un lien pour réinitialiser votre mot de passe.",
+  resetPassword: "Réinitialiser le mot de passe",
+  loginDescription: "Veuillez vous connecter pour continuer",
+  registerDescription: "Créez un compte pour commencer",
   enterPin: "Saisissez votre code PIN Kamba",
   pinIncorrect: "Code PIN incorrect.",
 

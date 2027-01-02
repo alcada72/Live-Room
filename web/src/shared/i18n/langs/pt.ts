@@ -161,6 +161,11 @@ const pt: i18nType = {
   continueWithGoogle: "Continuar com o Google",
   enterPin: "Adicione o seu PIN do Kamba",
   pinIncorrect: "O pin inserido não está correto",
+  forgotPasswordDescription:
+    "Digite o seu e-mail e enviaremos um link para redefinir a sua palavra-passe.",
+  resetPassword: "Redefinir palavra-passe",
+  loginDescription: "Por favor, inicie sessão para continuar",
+  registerDescription: "Crie uma conta para começar",
 
   name: "Nome",
   firstName: "Nome próprio",

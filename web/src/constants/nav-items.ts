@@ -1,10 +1,11 @@
-import type { Navigation } from "@/types/nav";
+import type { SidebarItem } from "@/@types/side";
 import { Home } from "lucide-react";
 
-const NavItems: Navigation[] = [
+const NavItems: SidebarItem[] = [
   {
     label: "Home",
     icon: Home,
+    href: "/",
   },
 ];
 
